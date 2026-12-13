@@ -5,7 +5,7 @@ permalink: /map/
 author_profile: true
 ---
 
-<h2>Upcoming Trips</h2>
+<h2>Upcoming (planned) trips</h2>
 
 <ul>
   <li>Lange Symposium — February 5, 2027, Los Angeles</li>
