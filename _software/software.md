@@ -6,16 +6,27 @@ title: "Softwares"
 
 Below is a (non-exhausive) list of softwares I am involved in, that I think are pretty cool. See my [github page](https://github.com/biona001) for more. 
 
-## GhostKnockoffGWAS
+## susieLMM
+
+An extension of SuSiE that uses a linear mixed model to account for gene-gene correlations in RNA fingerprinting.
+
+[GitHub page](https://github.com/Genentech/susieLMM)
+
+[Documentation](https://genentech.github.io/susieLMM/)
+
++ [susieLMM improves statistical power and reduces false positives in RNA fingerprinting](https://www.biorxiv.org/content/10.64898/2026.12.07.772064v2)<br>
+**Benjamin B. Chu**, Meena Subramaniam, Sandra Melo Carlos, Shiqi Xie, William F. Forrest, Jake Yeung. *bioRxiv preprint (2026)*
+
+## CITLasso
 
 Analyzing GWAS summary statistics data under the knockoff framework. 
 
-[GitHub page](https://github.com/biona001/Knockoffs.jl)
+[GitHub page](https://github.com/biona001/CITLasso)
 
-[Documentation](https://openmendel.github.io/MendelIHT.jl/latest/)
+[Documentation](https://biona001.github.io/CITLasso/dev/)
 
-+ [Beyond guilty by association at scale: searching for causal variants on the basis of genome-wide summary statistics](https://www.biorxiv.org/content/10.1101/2024.02.28.582621v2)
-Zihuai He\*, **Benjamin B. Chu**\*, James Yang\*, Jiaqi Gu\*, Zhaomeng Chen, Linxi Liu, Tim Morrison, Michael Belloy, Xinran Qi, Nima Hejazi, Maya Mathur, Yann Le Guen, Hua Tang, Trevor Hastie, Iuliana Ionita-Iaza, Chiara Sabatti, Emmanuel Candes. *bioRxiv preprint (2024)*
++ [CIT-Lasso: a scalable approach beyond guilty by association for identifying causal variants from genome-wide summary statistics](https://doi.org/10.1186/s13059-026-04185-w)<br>
+Zihuai He\*, **Benjamin B. Chu**\*, James Yang\*, Jiaqi Gu\*, Zhaomeng Chen, Linxi Liu, Tim Morrison, Michael E. Belloy, Xinran Qi, Nima Hejazi, Maya Mathur, Yann Le Guen, Hua Tang, Trevor Hastie, Iuliana Ionita-Laza, Emmanuel Candès, Chiara Sabatti. *Genome Biology (2026)*
 
 ## Knockoffs.jl
 

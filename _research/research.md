@@ -10,14 +10,17 @@ View full list at [Google scholar](https://scholar.google.com/citations?hl=en&us
 
 \* denotes equal contribution
 
-+ [It's a wrap: deriving distinct discoveries with FDR control after a GWAS pipeline](https://www.biorxiv.org/content/10.1101/2025.06.05.658138v1.abstract)  
-**Benjamin B. Chu**, Zihuai He, Chiara Sabatti. *bioRxiv preprint (2025)*
++ [susieLMM improves statistical power and reduces false positives in RNA fingerprinting](https://www.biorxiv.org/content/10.64898/2026.12.07.772064v2)<br>
+**Benjamin B. Chu**, Meena Subramaniam, Sandra Melo Carlos, Shiqi Xie, William F. Forrest, Jake Yeung. *bioRxiv preprint (2026)*
 
-+ [A blended genome and exome sequencing method captures genetic variation in an unbiased, high-quality, and cost-effective manner](https://www.biorxiv.org/content/10.1101/2024.09.06.611689v1.abstract)  
-Toni A Boltz\*, **Benjamin B. Chu**\*, Calwing Liao\*, Julia M Sealock\*, ... <100+ authors omitted>..., Benjamin M Neale, Daniel P Howrigan, Alicia R Martin. *bioRxiv preprint (2024)*
++ [It's a wrap: deriving distinct discoveries with FDR control after a GWAS analysis](https://doi.org/10.1093/bioadv/vbag260)<br>
+**Benjamin B. Chu**, Zihuai He, Chiara Sabatti. *Bioinformatics Advances (2026)*
 
-+ [Beyond guilty by association at scale: searching for causal variants on the basis of genome-wide summary statistics](https://www.biorxiv.org/content/10.1101/2024.02.28.582621v2)  
-Zihuai He\*, **Benjamin B. Chu**\*, James Yang\*, Jiaqi Gu\*, Zhaomeng Chen, Linxi Liu, Tim Morrison, Michael Belloy, Xinran Qi, Nima Hejazi, Maya Mathur, Yann Le Guen, Hua Tang, Trevor Hastie, Iuliana Ionita-Iaza, Chiara Sabatti, Emmanuel Candes. *bioRxiv preprint (2024)*
++ [A blended genome and exome sequencing method captures genetic variation in an unbiased and cost-effective manner](https://doi.org/10.1038/s41588-026-02669-w)<br>
+Toni A. Boltz\*, **Benjamin B. Chu**\*, Matthew DeFelice\*, Calwing Liao\*, Julia M. Sealock\*, et al. *Nature Genetics (2026)*
+
++ [CIT-Lasso: a scalable approach beyond guilty by association for identifying causal variants from genome-wide summary statistics](https://doi.org/10.1186/s13059-026-04185-w)<br>
+Zihuai He\*, **Benjamin B. Chu**\*, James Yang\*, Jiaqi Gu\*, Zhaomeng Chen, Linxi Liu, Tim Morrison, Michael E. Belloy, Xinran Qi, Nima Hejazi, Maya Mathur, Yann Le Guen, Hua Tang, Trevor Hastie, Iuliana Ionita-Laza, Emmanuel Candès, Chiara Sabatti. *Genome Biology (2026)*
 
 + [Second-order group knockoffs with applications to GWAS](https://academic.oup.com/bioinformatics/article/40/10/btae580/7789468)  
 **Benjamin B. Chu**, Jiaqi Gu, Zhaomeng Chen, Tim Morrison, Emmanuel Candes, Zihuai He, Chiara Sabatti. *Bioinformatics (2024)*
